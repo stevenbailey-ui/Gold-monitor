@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "manual_as_of": "2026-11-20",
   "model_as_of": "2026-11-20",
   "gold": {
-    "spot": 3807,
+    "spot": 3796,
     "trailing24": 3887,
     "ratio": 0.98,
     "forecast_2029": 4650,
     "trailing_months": 24,
     "verdict": "Bullish",
     "tag": "BULL",
-    "composite": 20
+    "composite": 16
   },
   "themes": [
     {
@@ -23,49 +23,49 @@
       "id": "macro_rates",
       "label": "Macro & rates",
       "signal": "base",
-      "reading": "deficit -5.8% GDP . real slope +0.35pp (-19bp 3m) (unscored)"
+      "reading": "deficit -5.8% GDP . real slope +0.36pp (-17bp 3m) (unscored)"
     },
     {
       "id": "usd_geo",
       "label": "USD & geopolitics",
-      "signal": "bear",
-      "reading": "DXY 104.7 (+2.5 20d) . Brent $88 (-18% 3m)"
+      "signal": "base",
+      "reading": "DXY 104.9 (+2.0 20d) . Brent $90 (-14% 3m)"
     },
     {
       "id": "mining_equities",
       "label": "Sector re-rate",
       "signal": "bull",
-      "reading": "spot/24m 0.98 . GDXJ/gold 0.026"
+      "reading": "spot/24m 0.98 . GDXJ/gold 0.027"
     }
   ],
   "divergence": {
     "d_real_yield_bp": -1.0,
-    "real_yield_level": 2.89,
-    "real_yield_as_of": "2026-12-07",
+    "real_yield_level": 2.88,
+    "real_yield_as_of": "2026-12-08",
     "rates_stale": false,
-    "d_dxy_pct": 0.06,
-    "expected_gold_pct": 0.05,
-    "actual_gold_pct": -0.04,
-    "residual_pp": -0.09,
-    "verdict": "Tracking textbook within 0.1pp",
+    "d_dxy_pct": 0.17,
+    "expected_gold_pct": -0.06,
+    "actual_gold_pct": -0.3,
+    "residual_pp": -0.24,
+    "verdict": "Tracking textbook within 0.2pp",
     "signal": "textbook"
   },
   "real_curve_slope": {
-    "as_of": "2026-12-07",
-    "prior_as_of": "2026-09-03",
-    "slope_now_pp": 0.35,
-    "slope_prior_pp": 0.54,
-    "change_bp": -19.0
+    "as_of": "2026-12-08",
+    "prior_as_of": "2026-09-04",
+    "slope_now_pp": 0.36,
+    "slope_prior_pp": 0.53,
+    "change_bp": -17.0
   },
   "opportunity_cost": {
-    "gap_1m": 6.4,
-    "gap_3m": 4.3,
-    "ndx_1m": -1.1,
-    "gold_1m": -7.5,
-    "ndx_3m": -9.3,
-    "gold_3m": -13.6,
-    "gdxj_3m": -23.9,
-    "verdict": "Gap +4pp 3m / +6pp 1m - no extreme",
+    "gap_1m": 2.0,
+    "gap_3m": 6.2,
+    "ndx_1m": -3.8,
+    "gold_1m": -5.8,
+    "ndx_3m": -7.7,
+    "gold_3m": -13.9,
+    "gdxj_3m": -17.6,
+    "verdict": "Gap +6pp 3m / +2pp 1m - no extreme",
     "signal": "base"
   },
   "basis_monitor": {
@@ -76,11 +76,11 @@
     "calendar": {
       "front": "G27",
       "next": "J27",
-      "front_px": 3807.4,
-      "next_px": 3838.2,
-      "carry_pct": 5.11,
+      "front_px": 3795.8,
+      "next_px": 3827.7,
+      "carry_pct": 5.31,
       "sofr_pct": 3.91,
-      "lease_pct": -1.2,
+      "lease_pct": -1.4,
       "backwardation": false,
       "stress": false
     },
@@ -104,12 +104,12 @@
     "scored": false
   },
   "swap": {
-    "pl_gbp": -3970,
+    "pl_gbp": -2941,
     "costs_gbp": 10.0,
     "stale": false
   },
   "portfolio": {
-    "current": 369941,
+    "current": 395153,
     "v2029_base": 0.77,
     "income_2029": 31570,
     "income_yield": 4.1,
@@ -122,64 +122,64 @@
     "africa": {
       "name": "Africa",
       "desc": "Gold producer + developer",
-      "value": 349722,
-      "pct": 94.5,
+      "value": 374137,
+      "pct": 94.7,
       "npv": "0.513 - 1.659",
       "jur": "8% disc",
       "jsig": "base",
       "lens": "0.8\u00d7 P/NAV 2030 \u00b7 10% haircut",
       "next": "New mine FID",
-      "liq": "7.3d @ 20% ADV",
-      "beta": 1.5,
-      "beta_up": 1.94,
-      "beta_down": 1.35,
-      "beta_r2": 0.53,
+      "liq": "7.8d @ 20% ADV",
+      "beta": 1.64,
+      "beta_up": 2.15,
+      "beta_down": 1.23,
+      "beta_r2": 0.588,
       "beta_adverse": false,
       "lsig": "base",
-      "adtv": 238407,
-      "ltrend": 1.12
+      "adtv": 240068,
+      "ltrend": 1.18
     },
     "asia": {
       "name": "Asia",
       "desc": "Gold developer (construction)",
-      "value": 20219,
-      "pct": 5.5,
+      "value": 21016,
+      "pct": 5.3,
       "npv": "0.154 - 0.465",
       "jur": "8% disc",
       "jsig": "base",
       "lens": "0.75\u00d7 P/NAV 2030 \u00b7 20% haircut",
       "next": "Flagship first gold",
       "liq": "0.2d @ 20% ADV",
-      "beta": 1.07,
-      "beta_up": 1.79,
-      "beta_down": 1.44,
-      "beta_r2": 0.324,
+      "beta": 1.08,
+      "beta_up": 0.71,
+      "beta_down": 1.42,
+      "beta_r2": 0.282,
       "beta_adverse": false,
       "lsig": "bull",
-      "adtv": 453273,
-      "ltrend": 1.11
+      "adtv": 450813,
+      "ltrend": 1.16
     }
   },
   "rotation": {
     "sessions": 5,
     "regime": "up",
-    "r_africa_pct": 2.91,
-    "r_asia_pct": 5.68,
-    "r_gold_gbp_pct": 4.13,
-    "beta_spread": 0.15,
-    "r_gold_usd_pct": 3.25,
+    "r_africa_pct": 3.09,
+    "r_asia_pct": 7.41,
+    "r_gold_gbp_pct": 0.64,
+    "beta_spread": 1.44,
+    "r_gold_usd_pct": 0.66,
     "regime_fx_driven": false,
-    "expected_spread_pct": 0.62,
-    "residual_pp": -3.39,
+    "expected_spread_pct": 0.93,
+    "residual_pp": -5.24,
     "threshold_pp": 5.0,
-    "signal": "base",
+    "signal": "bull",
     "low_confidence": false,
-    "verdict": "Africa behind beta by 3.4pp over 5 sessions (up-tape)",
-    "headline": "IN LINE - HOLD",
-    "tone": "flat",
-    "plain": "Africa +2.9%, Asia +5.7% over 5 sessions. Gold in GBP +4.1% implied Africa ahead by +0.6pp; it finished 3.4pp behind that.",
-    "implication": "Within the +/-5.0pp band. Asia re-rating faster than beta explains - entry spread narrowing. 1.6pp from the trigger.",
-    "gap_to_trigger_pp": 1.6
+    "verdict": "Africa behind beta by 5.2pp over 5 sessions (up-tape)",
+    "headline": "ENTRY COMPRESSED - ASIA RAN",
+    "tone": "bad",
+    "plain": "Africa +3.1%, Asia +7.4% over 5 sessions. Gold in GBP +0.6% implied Africa ahead by +0.9pp; it finished 5.2pp behind that.",
+    "implication": "Asia has re-rated ahead of beta. Entry spread has gone against you; do not chase.",
+    "gap_to_trigger_pp": 0.0
   },
   "scenarios": {
     "2026": {
@@ -253,8 +253,8 @@
   ],
   "fetch_notes": [],
   "_raw": {
-    "real_yield": 2.89,
-    "real_yield_date": "2026-12-07",
-    "dxy": 104.73600006103516
+    "real_yield": 2.88,
+    "real_yield_date": "2026-12-08",
+    "dxy": 104.90899658203125
   }
 }
