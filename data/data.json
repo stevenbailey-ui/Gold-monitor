@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "manual_as_of": "2026-11-20",
   "model_as_of": "2026-11-20",
   "gold": {
-    "spot": 3742,
+    "spot": 3744,
     "trailing24": 3887,
     "ratio": 0.96,
     "forecast_2029": 4650,
     "trailing_months": 24,
-    "verdict": "Strongly bullish",
+    "verdict": "Bullish",
     "tag": "BULL",
-    "composite": 34
+    "composite": 20
   },
   "themes": [
     {
       "id": "demand_flows",
       "label": "Demand & flows",
       "signal": "bull",
-      "reading": "ETF +16 t/mo . COT 26.4% OI . CB 219 t/qtr"
+      "reading": "ETF +16 t/mo . COT 28.0% OI . CB 219 t/qtr"
     },
     {
       "id": "macro_rates",
       "label": "Macro & rates",
       "signal": "base",
-      "reading": "deficit -5.8% GDP . real slope +0.37pp (-16bp 3m) (unscored)"
+      "reading": "deficit -5.8% GDP . real slope +0.38pp (-14bp 3m) (unscored)"
     },
     {
       "id": "usd_geo",
       "label": "USD & geopolitics",
-      "signal": "bull",
-      "reading": "DXY 105.1 (+1.9 20d) . Brent $84 (-20% 3m)"
+      "signal": "bear",
+      "reading": "DXY 105.5 (+2.3 20d) . Brent $85 (-20% 3m)"
     },
     {
       "id": "mining_equities",
@@ -39,33 +39,33 @@
     }
   ],
   "divergence": {
-    "d_real_yield_bp": -7.0,
-    "real_yield_level": 2.81,
-    "real_yield_as_of": "2026-12-09",
+    "d_real_yield_bp": -1.0,
+    "real_yield_level": 2.8,
+    "real_yield_as_of": "2026-12-10",
     "rates_stale": false,
-    "d_dxy_pct": 0.18,
-    "expected_gold_pct": 0.54,
-    "actual_gold_pct": -1.41,
-    "residual_pp": -1.95,
-    "verdict": "Gold lagging textbook by 2.0pp",
-    "signal": "gold_lagging"
+    "d_dxy_pct": 0.42,
+    "expected_gold_pct": -0.28,
+    "actual_gold_pct": 0.05,
+    "residual_pp": 0.33,
+    "verdict": "Tracking textbook within 0.3pp",
+    "signal": "textbook"
   },
   "real_curve_slope": {
-    "as_of": "2026-12-09",
-    "prior_as_of": "2026-09-08",
-    "slope_now_pp": 0.37,
-    "slope_prior_pp": 0.53,
-    "change_bp": -16.0
+    "as_of": "2026-12-10",
+    "prior_as_of": "2026-09-09",
+    "slope_now_pp": 0.38,
+    "slope_prior_pp": 0.52,
+    "change_bp": -14.0
   },
   "opportunity_cost": {
-    "gap_1m": 0.1,
-    "gap_3m": 2.5,
-    "ndx_1m": -6.3,
-    "gold_1m": -6.5,
-    "ndx_3m": -11.5,
+    "gap_1m": -0.8,
+    "gap_3m": 4.3,
+    "ndx_1m": -7.3,
+    "gold_1m": -6.4,
+    "ndx_3m": -9.7,
     "gold_3m": -14.0,
-    "gdxj_3m": -24.5,
-    "verdict": "Gap +2pp 3m / +0pp 1m - no extreme",
+    "gdxj_3m": -21.3,
+    "verdict": "Gap +4pp 3m / -1pp 1m - no extreme",
     "signal": "base"
   },
   "basis_monitor": {
@@ -76,21 +76,21 @@
     "calendar": {
       "front": "G27",
       "next": "J27",
-      "front_px": 3741.4,
-      "next_px": 3783.1,
-      "carry_pct": 7.1,
-      "sofr_pct": 3.91,
-      "lease_pct": -3.19,
+      "front_px": 3743.7,
+      "next_px": 3774.5,
+      "carry_pct": 5.2,
+      "sofr_pct": 4.15,
+      "lease_pct": -1.05,
       "backwardation": false,
       "stress": false
     },
     "positioning": {
-      "as_of": "2026-12-01",
+      "as_of": "2026-12-08",
       "weeks": 520,
-      "swap_net_short_pct_oi": 48.9,
+      "swap_net_short_pct_oi": 51.6,
       "swap_pctl_q1": 0.97,
       "swap_pctl_q2": 0.97,
-      "mm_pctl_q1": 0.69,
+      "mm_pctl_q1": 0.68,
       "mm_extreme": false,
       "excess_short": true
     },
@@ -104,12 +104,12 @@
     "scored": false
   },
   "swap": {
-    "pl_gbp": -2966,
+    "pl_gbp": -2946,
     "costs_gbp": 10.0,
     "stale": false
   },
   "portfolio": {
-    "current": 377803,
+    "current": 380572,
     "v2029_base": 0.77,
     "income_2029": 31570,
     "income_yield": 4.1,
@@ -122,7 +122,7 @@
     "africa": {
       "name": "Africa",
       "desc": "Gold producer + developer",
-      "value": 357640,
+      "value": 360280,
       "pct": 94.7,
       "npv": "0.513 - 1.659",
       "jur": "8% disc",
@@ -136,13 +136,13 @@
       "beta_r2": 0.64,
       "beta_adverse": false,
       "lsig": "base",
-      "adtv": 228176,
+      "adtv": 229860,
       "ltrend": 1.16
     },
     "asia": {
       "name": "Asia",
       "desc": "Gold developer (construction)",
-      "value": 20163,
+      "value": 20292,
       "pct": 5.3,
       "npv": "0.154 - 0.465",
       "jur": "8% disc",
@@ -156,30 +156,30 @@
       "beta_r2": 0.393,
       "beta_adverse": false,
       "lsig": "bull",
-      "adtv": 419531,
+      "adtv": 422215,
       "ltrend": 1.07
     }
   },
   "rotation": {
     "sessions": 5,
     "regime": "down",
-    "r_africa_pct": -0.55,
-    "r_asia_pct": 2.29,
-    "r_gold_gbp_pct": -1.06,
+    "r_africa_pct": 0.18,
+    "r_asia_pct": 2.94,
+    "r_gold_gbp_pct": -0.6,
     "beta_spread": 0.38,
-    "r_gold_usd_pct": -1.08,
+    "r_gold_usd_pct": -1.05,
     "regime_fx_driven": false,
-    "expected_spread_pct": -0.4,
-    "residual_pp": -2.43,
+    "expected_spread_pct": -0.23,
+    "residual_pp": -2.53,
     "threshold_pp": 5.0,
     "signal": "base",
     "low_confidence": false,
-    "verdict": "Africa behind beta by 2.4pp over 5 sessions (down-tape)",
+    "verdict": "Africa behind beta by 2.5pp over 5 sessions (down-tape)",
     "headline": "IN LINE - HOLD",
     "tone": "flat",
-    "plain": "Africa -0.6%, Asia +2.3% over 5 sessions. Gold in GBP -1.1% implied Africa ahead by -0.4pp; it finished 2.4pp behind that.",
-    "implication": "Within the +/-5.0pp band. Asia re-rating faster than beta explains - entry spread narrowing. 2.6pp from the trigger.",
-    "gap_to_trigger_pp": 2.6
+    "plain": "Africa +0.2%, Asia +2.9% over 5 sessions. Gold in GBP -0.6% implied Africa ahead by -0.2pp; it finished 2.5pp behind that.",
+    "implication": "Within the +/-5.0pp band. Asia re-rating faster than beta explains - entry spread narrowing. 2.5pp from the trigger.",
+    "gap_to_trigger_pp": 2.5
   },
   "scenarios": {
     "2026": {
@@ -253,8 +253,8 @@
   ],
   "fetch_notes": [],
   "_raw": {
-    "real_yield": 2.81,
-    "real_yield_date": "2026-12-09",
-    "dxy": 105.08799743652344
+    "real_yield": 2.8,
+    "real_yield_date": "2026-12-10",
+    "dxy": 105.51000213623047
   }
 }
