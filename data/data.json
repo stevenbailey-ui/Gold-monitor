@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "manual_as_of": "2026-11-20",
   "model_as_of": "2026-11-20",
   "gold": {
@@ -10,7 +10,7 @@
     "trailing_months": 24,
     "verdict": "Bullish",
     "tag": "BULL",
-    "composite": 20
+    "composite": 13
   },
   "themes": [
     {
@@ -29,7 +29,7 @@
       "id": "usd_geo",
       "label": "USD & geopolitics",
       "signal": "bear",
-      "reading": "DXY 106.1 (+2.4 20d) . Brent $88 (-15% 3m)"
+      "reading": "DXY 106.1 (+2.4 20d) . Brent $91 (-13% 3m)"
     },
     {
       "id": "mining_equities",
@@ -43,11 +43,11 @@
     "real_yield_level": 2.86,
     "real_yield_as_of": "2026-12-22",
     "rates_stale": true,
-    "d_dxy_pct": -0.29,
-    "expected_gold_pct": 0.26,
-    "actual_gold_pct": 0.38,
-    "residual_pp": 0.12,
-    "verdict": "Tracking textbook within 0.1pp (rates leg stale)",
+    "d_dxy_pct": -0.0,
+    "expected_gold_pct": 0.0,
+    "actual_gold_pct": -0.01,
+    "residual_pp": -0.01,
+    "verdict": "Tracking textbook within 0.0pp (rates leg stale)",
     "signal": "textbook"
   },
   "real_curve_slope": {
@@ -104,12 +104,12 @@
     "scored": false
   },
   "swap": {
-    "pl_gbp": -2785,
+    "pl_gbp": -1607,
     "costs_gbp": 10.0,
     "stale": false
   },
   "portfolio": {
-    "current": 379107,
+    "current": 389665,
     "v2029_base": 0.77,
     "income_2029": 31570,
     "income_yield": 4.1,
@@ -122,64 +122,64 @@
     "africa": {
       "name": "Africa",
       "desc": "Gold producer + developer",
-      "value": 358960,
-      "pct": 94.7,
+      "value": 369518,
+      "pct": 94.8,
       "npv": "0.513 - 1.659",
       "jur": "8% disc",
       "jsig": "base",
       "lens": "0.8\u00d7 P/NAV 2030 \u00b7 10% haircut",
       "next": "New mine FID",
       "liq": "9.1d @ 20% ADV",
-      "beta": 1.89,
-      "beta_up": 2.5,
-      "beta_down": 1.69,
-      "beta_r2": 0.538,
+      "beta": 1.62,
+      "beta_up": 1.98,
+      "beta_down": 1.28,
+      "beta_r2": 0.602,
       "beta_adverse": false,
       "lsig": "base",
-      "adtv": 197098,
-      "ltrend": 0.8
+      "adtv": 202895,
+      "ltrend": 0.79
     },
     "asia": {
       "name": "Asia",
       "desc": "Gold developer (construction)",
       "value": 20147,
-      "pct": 5.3,
+      "pct": 5.2,
       "npv": "0.154 - 0.465",
       "jur": "8% disc",
       "jsig": "base",
       "lens": "0.75\u00d7 P/NAV 2030 \u00b7 20% haircut",
       "next": "Flagship first gold",
       "liq": "0.2d @ 20% ADV",
-      "beta": 1.39,
-      "beta_up": 1.38,
-      "beta_down": 1.37,
-      "beta_r2": 0.34,
+      "beta": 1.15,
+      "beta_up": 0.83,
+      "beta_down": 1.46,
+      "beta_r2": 0.31,
       "beta_adverse": false,
       "lsig": "bull",
       "adtv": 416884,
-      "ltrend": 0.81
+      "ltrend": 0.69
     }
   },
   "rotation": {
     "sessions": 5,
     "regime": "down",
-    "r_africa_pct": 2.64,
-    "r_asia_pct": 0.29,
-    "r_gold_gbp_pct": -0.22,
-    "beta_spread": 0.32,
-    "r_gold_usd_pct": -0.56,
+    "r_africa_pct": 3.7,
+    "r_asia_pct": -1.42,
+    "r_gold_gbp_pct": -2.28,
+    "beta_spread": -0.18,
+    "r_gold_usd_pct": -2.35,
     "regime_fx_driven": false,
-    "expected_spread_pct": -0.07,
-    "residual_pp": 2.42,
+    "expected_spread_pct": 0.41,
+    "residual_pp": 4.71,
     "threshold_pp": 5.0,
     "signal": "base",
     "low_confidence": false,
-    "verdict": "Africa ahead of beta by 2.4pp over 5 sessions (down-tape)",
+    "verdict": "Africa ahead of beta by 4.7pp over 5 sessions (down-tape)",
     "headline": "IN LINE - HOLD",
     "tone": "flat",
-    "plain": "Africa +2.6%, Asia +0.3% over 5 sessions. Gold in GBP -0.2% implied Africa ahead by -0.1pp; it finished 2.4pp further ahead of that.",
-    "implication": "Within the +/-5.0pp band. Africa firming vs Asia; 2.6pp from an entry window.",
-    "gap_to_trigger_pp": 2.6
+    "plain": "Africa +3.7%, Asia -1.4% over 5 sessions. Gold in GBP -2.3% implied Africa ahead by +0.4pp; it finished 4.7pp further ahead of that.",
+    "implication": "Within the +/-5.0pp band. Africa firming vs Asia; 0.3pp from an entry window.",
+    "gap_to_trigger_pp": 0.3
   },
   "scenarios": {
     "2026": {
@@ -257,6 +257,6 @@
   "_raw": {
     "real_yield": 2.86,
     "real_yield_date": "2026-12-22",
-    "dxy": 106.06400299072266
+    "dxy": 106.05999755859375
   }
 }
