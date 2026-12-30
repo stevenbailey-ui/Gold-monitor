@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-30",
   "manual_as_of": "2026-11-20",
   "model_as_of": "2026-11-20",
   "gold": {
-    "spot": 3623,
+    "spot": 3552,
     "trailing24": 3887,
-    "ratio": 0.93,
+    "ratio": 0.91,
     "forecast_2029": 4650,
     "trailing_months": 24,
-    "verdict": "Bullish",
-    "tag": "BULL",
-    "composite": 13
+    "verdict": "Balanced",
+    "tag": "BASE",
+    "composite": 9
   },
   "themes": [
     {
@@ -23,49 +23,49 @@
       "id": "macro_rates",
       "label": "Macro & rates",
       "signal": "base",
-      "reading": "deficit -5.8% GDP . real slope +0.40pp (+2bp 3m) (unscored)"
+      "reading": "deficit -5.8% GDP . real slope +0.40pp (+4bp 3m) (unscored)"
     },
     {
       "id": "usd_geo",
       "label": "USD & geopolitics",
       "signal": "bear",
-      "reading": "DXY 106.4 (+2.0 20d) . Brent $89 (-13% 3m)"
+      "reading": "DXY 106.8 (+2.4 20d) . Brent $87 (-16% 3m)"
     },
     {
       "id": "mining_equities",
       "label": "Sector re-rate",
       "signal": "bull",
-      "reading": "spot/24m 0.93 . GDXJ/gold 0.026"
+      "reading": "spot/24m 0.91 . GDXJ/gold 0.026"
     }
   ],
   "divergence": {
-    "d_real_yield_bp": 1.0,
+    "d_real_yield_bp": 0.0,
     "real_yield_level": 2.87,
-    "real_yield_as_of": "2026-12-24",
+    "real_yield_as_of": "2026-12-28",
     "rates_stale": false,
-    "d_dxy_pct": 0.35,
-    "expected_gold_pct": -0.42,
-    "actual_gold_pct": -0.66,
-    "residual_pp": -0.24,
-    "verdict": "Tracking textbook within 0.2pp",
-    "signal": "textbook"
+    "d_dxy_pct": 0.34,
+    "expected_gold_pct": -0.3,
+    "actual_gold_pct": -1.96,
+    "residual_pp": -1.66,
+    "verdict": "Gold lagging textbook by 1.7pp",
+    "signal": "gold_lagging"
   },
   "real_curve_slope": {
-    "as_of": "2026-12-24",
-    "prior_as_of": "2026-09-23",
+    "as_of": "2026-12-28",
+    "prior_as_of": "2026-09-24",
     "slope_now_pp": 0.4,
-    "slope_prior_pp": 0.38,
-    "change_bp": 2.0
+    "slope_prior_pp": 0.36,
+    "change_bp": 4.0
   },
   "opportunity_cost": {
-    "gap_1m": 7.7,
-    "gap_3m": 5.5,
-    "ndx_1m": 7.2,
-    "gold_1m": -0.5,
-    "ndx_3m": -7.8,
-    "gold_3m": -13.3,
+    "gap_1m": 6.3,
+    "gap_3m": 6.5,
+    "ndx_1m": 3.9,
+    "gold_1m": -2.4,
+    "ndx_3m": -8.5,
+    "gold_3m": -15.0,
     "gdxj_3m": -18.6,
-    "verdict": "Gap +6pp 3m / +8pp 1m - no extreme",
+    "verdict": "Gap +6pp 3m / +6pp 1m - no extreme",
     "signal": "base"
   },
   "basis_monitor": {
@@ -76,11 +76,11 @@
     "calendar": {
       "front": "G27",
       "next": "J27",
-      "front_px": 3623.1,
-      "next_px": 3653.3,
-      "carry_pct": 5.27,
+      "front_px": 3552.3,
+      "next_px": 3579.4,
+      "carry_pct": 4.81,
       "sofr_pct": 4.22,
-      "lease_pct": -1.05,
+      "lease_pct": -0.59,
       "backwardation": false,
       "stress": false
     },
@@ -104,12 +104,12 @@
     "scored": false
   },
   "swap": {
-    "pl_gbp": -1607,
+    "pl_gbp": -1138,
     "costs_gbp": 10.0,
     "stale": false
   },
   "portfolio": {
-    "current": 389665,
+    "current": 388055,
     "v2029_base": 0.77,
     "income_2029": 31570,
     "income_yield": 4.1,
@@ -122,28 +122,28 @@
     "africa": {
       "name": "Africa",
       "desc": "Gold producer + developer",
-      "value": 369518,
-      "pct": 94.8,
+      "value": 368198,
+      "pct": 94.9,
       "npv": "0.513 - 1.659",
       "jur": "8% disc",
       "jsig": "base",
       "lens": "0.8\u00d7 P/NAV 2030 \u00b7 10% haircut",
       "next": "New mine FID",
-      "liq": "9.1d @ 20% ADV",
+      "liq": "8.6d @ 20% ADV",
       "beta": 1.62,
       "beta_up": 1.98,
       "beta_down": 1.28,
       "beta_r2": 0.602,
       "beta_adverse": false,
       "lsig": "base",
-      "adtv": 202895,
-      "ltrend": 0.79
+      "adtv": 214782,
+      "ltrend": 0.75
     },
     "asia": {
       "name": "Asia",
       "desc": "Gold developer (construction)",
-      "value": 20147,
-      "pct": 5.2,
+      "value": 19857,
+      "pct": 5.1,
       "npv": "0.154 - 0.465",
       "jur": "8% disc",
       "jsig": "base",
@@ -156,8 +156,8 @@
       "beta_r2": 0.31,
       "beta_adverse": false,
       "lsig": "bull",
-      "adtv": 416884,
-      "ltrend": 0.69
+      "adtv": 410886,
+      "ltrend": 0.57
     }
   },
   "rotation": {
@@ -254,7 +254,7 @@
   "fetch_notes": [],
   "_raw": {
     "real_yield": 2.87,
-    "real_yield_date": "2026-12-24",
-    "dxy": 106.41400146484375
+    "real_yield_date": "2026-12-28",
+    "dxy": 106.7509994506836
   }
 }
