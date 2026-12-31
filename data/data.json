@@ -1,70 +1,70 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "manual_as_of": "2026-11-20",
   "model_as_of": "2026-11-20",
   "gold": {
-    "spot": 3552,
+    "spot": 3800,
     "trailing24": 3887,
-    "ratio": 0.91,
+    "ratio": 0.98,
     "forecast_2029": 4650,
     "trailing_months": 24,
-    "verdict": "Balanced",
-    "tag": "BASE",
-    "composite": 9
+    "verdict": "Bullish",
+    "tag": "BULL",
+    "composite": 20
   },
   "themes": [
     {
       "id": "demand_flows",
       "label": "Demand & flows",
       "signal": "bull",
-      "reading": "ETF +16 t/mo . COT 28.5% OI . CB 219 t/qtr"
+      "reading": "ETF +16 t/mo . COT 28.2% OI . CB 219 t/qtr"
     },
     {
       "id": "macro_rates",
       "label": "Macro & rates",
       "signal": "base",
-      "reading": "deficit -5.8% GDP . real slope +0.40pp (+4bp 3m) (unscored)"
+      "reading": "deficit -5.8% GDP . real slope +0.40pp (+1bp 3m) (unscored)"
     },
     {
       "id": "usd_geo",
       "label": "USD & geopolitics",
       "signal": "bear",
-      "reading": "DXY 106.8 (+2.4 20d) . Brent $87 (-16% 3m)"
+      "reading": "DXY 107.0 (+2.3 20d) . Brent $81 (-18% 3m)"
     },
     {
       "id": "mining_equities",
       "label": "Sector re-rate",
       "signal": "bull",
-      "reading": "spot/24m 0.91 . GDXJ/gold 0.026"
+      "reading": "spot/24m 0.98 . GDXJ/gold 0.024"
     }
   ],
   "divergence": {
-    "d_real_yield_bp": 0.0,
-    "real_yield_level": 2.87,
-    "real_yield_as_of": "2026-12-28",
+    "d_real_yield_bp": 2.0,
+    "real_yield_level": 2.89,
+    "real_yield_as_of": "2026-12-29",
     "rates_stale": false,
-    "d_dxy_pct": 0.34,
-    "expected_gold_pct": -0.3,
-    "actual_gold_pct": -1.96,
-    "residual_pp": -1.66,
-    "verdict": "Gold lagging textbook by 1.7pp",
-    "signal": "gold_lagging"
+    "d_dxy_pct": 0.24,
+    "expected_gold_pct": -0.42,
+    "actual_gold_pct": 6.98,
+    "residual_pp": 7.4,
+    "verdict": "Gold outperforming textbook by 7.4pp",
+    "signal": "structural_bid"
   },
   "real_curve_slope": {
-    "as_of": "2026-12-28",
-    "prior_as_of": "2026-09-24",
+    "as_of": "2026-12-29",
+    "prior_as_of": "2026-09-25",
     "slope_now_pp": 0.4,
-    "slope_prior_pp": 0.36,
-    "change_bp": 4.0
+    "slope_prior_pp": 0.39,
+    "change_bp": 1.0
   },
   "opportunity_cost": {
-    "gap_1m": 6.3,
-    "gap_3m": 6.5,
-    "ndx_1m": 3.9,
-    "gold_1m": -2.4,
-    "ndx_3m": -8.5,
-    "gold_3m": -15.0,
-    "gdxj_3m": -18.6,
+    "gap_1m": 5.5,
+    "gap_3m": 6.3,
+    "ndx_1m": 1.8,
+    "gold_1m": -3.7,
+    "ndx_3m": -9.4,
+    "gold_3m": -15.7,
+    "gdxj_3m": -21.7,
     "verdict": "Gap +6pp 3m / +6pp 1m - no extreme",
     "signal": "base"
   },
@@ -73,19 +73,9 @@
     "tone": "warn",
     "plain": "One leg sustained: excess bank-proxy short. Needs the other two before it means anything. Physical leg not entered (manual).",
     "efp": null,
-    "calendar": {
-      "front": "G27",
-      "next": "J27",
-      "front_px": 3552.3,
-      "next_px": 3579.4,
-      "carry_pct": 4.81,
-      "sofr_pct": 4.22,
-      "lease_pct": -0.59,
-      "backwardation": false,
-      "stress": false
-    },
+    "calendar": null,
     "positioning": {
-      "as_of": "2026-12-21",
+      "as_of": "2026-12-28",
       "weeks": 520,
       "swap_net_short_pct_oi": 51.6,
       "swap_pctl_q1": 0.95,
@@ -130,10 +120,10 @@
       "lens": "0.8\u00d7 P/NAV 2030 \u00b7 10% haircut",
       "next": "New mine FID",
       "liq": "8.6d @ 20% ADV",
-      "beta": 1.62,
-      "beta_up": 1.98,
-      "beta_down": 1.28,
-      "beta_r2": 0.602,
+      "beta": 1.55,
+      "beta_up": 1.44,
+      "beta_down": 1.66,
+      "beta_r2": 0.639,
       "beta_adverse": false,
       "lsig": "base",
       "adtv": 214782,
@@ -150,10 +140,10 @@
       "lens": "0.75\u00d7 P/NAV 2030 \u00b7 20% haircut",
       "next": "Flagship first gold",
       "liq": "0.2d @ 20% ADV",
-      "beta": 1.15,
-      "beta_up": 0.83,
-      "beta_down": 1.46,
-      "beta_r2": 0.31,
+      "beta": 1.13,
+      "beta_up": 0.98,
+      "beta_down": 1.23,
+      "beta_r2": 0.42,
       "beta_adverse": false,
       "lsig": "bull",
       "adtv": 410886,
@@ -163,23 +153,23 @@
   "rotation": {
     "sessions": 5,
     "regime": "down",
-    "r_africa_pct": 3.7,
-    "r_asia_pct": -1.42,
-    "r_gold_gbp_pct": -2.28,
-    "beta_spread": -0.18,
-    "r_gold_usd_pct": -2.35,
+    "r_africa_pct": 3.33,
+    "r_asia_pct": -1.86,
+    "r_gold_gbp_pct": -2.98,
+    "beta_spread": 0.43,
+    "r_gold_usd_pct": -3.09,
     "regime_fx_driven": false,
-    "expected_spread_pct": 0.41,
-    "residual_pp": 4.71,
+    "expected_spread_pct": -1.28,
+    "residual_pp": 6.48,
     "threshold_pp": 5.0,
-    "signal": "base",
+    "signal": "bear",
     "low_confidence": false,
-    "verdict": "Africa ahead of beta by 4.7pp over 5 sessions (down-tape)",
-    "headline": "IN LINE - HOLD",
-    "tone": "flat",
-    "plain": "Africa +3.7%, Asia -1.4% over 5 sessions. Gold in GBP -2.3% implied Africa ahead by +0.4pp; it finished 4.7pp further ahead of that.",
-    "implication": "Within the +/-5.0pp band. Africa firming vs Asia; 0.3pp from an entry window.",
-    "gap_to_trigger_pp": 0.3
+    "verdict": "Africa ahead of beta by 6.5pp over 5 sessions (down-tape)",
+    "headline": "ENTRY WINDOW - AFRICA RICH",
+    "tone": "good",
+    "plain": "Africa +3.3%, Asia -1.9% over 5 sessions. Gold in GBP -3.0% implied Africa ahead by -1.3pp; it finished 6.5pp further ahead of that.",
+    "implication": "Africa is rich against Asia beyond the band. Favourable to sell into.",
+    "gap_to_trigger_pp": 0.0
   },
   "scenarios": {
     "2026": {
@@ -251,10 +241,14 @@
       "body": "Batong Buhay: permit EXPA-079 not yet issued, drilling anticipated H2-26, historical resource non-JORC. Exploration funding competes with debt service until La India generates FCF. <b>Optionality beyond the exit window; no action.</b>"
     }
   ],
-  "fetch_notes": [],
+  "fetch_notes": [
+    "gold:yahoo:KeyError",
+    "brent:yahoo:KeyError",
+    "basis:calendar:KeyError"
+  ],
   "_raw": {
-    "real_yield": 2.87,
-    "real_yield_date": "2026-12-28",
-    "dxy": 106.7509994506836
+    "real_yield": 2.89,
+    "real_yield_date": "2026-12-29",
+    "dxy": 106.99199676513672
   }
 }
