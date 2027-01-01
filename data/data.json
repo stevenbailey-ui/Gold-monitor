@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "manual_as_of": "2026-11-20",
   "model_as_of": "2026-11-20",
   "gold": {
     "spot": 3800,
-    "trailing24": 3887,
-    "ratio": 0.98,
+    "trailing24": 3929,
+    "ratio": 0.97,
     "forecast_2029": 4650,
     "trailing_months": 24,
     "verdict": "Bullish",
     "tag": "BULL",
-    "composite": 20
+    "composite": 13
   },
   "themes": [
     {
@@ -23,49 +23,49 @@
       "id": "macro_rates",
       "label": "Macro & rates",
       "signal": "base",
-      "reading": "deficit -5.8% GDP . real slope +0.40pp (+1bp 3m) (unscored)"
+      "reading": "deficit -5.8% GDP . real slope +0.41pp (+3bp 3m) (unscored)"
     },
     {
       "id": "usd_geo",
       "label": "USD & geopolitics",
       "signal": "bear",
-      "reading": "DXY 107.0 (+2.3 20d) . Brent $81 (-18% 3m)"
+      "reading": "DXY 107.4 (+2.6 20d) . Brent $81 (-12% 3m)"
     },
     {
       "id": "mining_equities",
       "label": "Sector re-rate",
       "signal": "bull",
-      "reading": "spot/24m 0.98 . GDXJ/gold 0.024"
+      "reading": "spot/24m 0.97 . GDXJ/gold 0.023"
     }
   ],
   "divergence": {
-    "d_real_yield_bp": 2.0,
-    "real_yield_level": 2.89,
-    "real_yield_as_of": "2026-12-29",
+    "d_real_yield_bp": 1.0,
+    "real_yield_level": 2.9,
+    "real_yield_as_of": "2026-12-30",
     "rates_stale": false,
-    "d_dxy_pct": 0.24,
-    "expected_gold_pct": -0.42,
-    "actual_gold_pct": 6.98,
-    "residual_pp": 7.4,
-    "verdict": "Gold outperforming textbook by 7.4pp",
+    "d_dxy_pct": 0.46,
+    "expected_gold_pct": -0.51,
+    "actual_gold_pct": 0.0,
+    "residual_pp": 0.51,
+    "verdict": "Gold outperforming textbook by 0.5pp",
     "signal": "structural_bid"
   },
   "real_curve_slope": {
-    "as_of": "2026-12-29",
-    "prior_as_of": "2026-09-25",
-    "slope_now_pp": 0.4,
-    "slope_prior_pp": 0.39,
-    "change_bp": 1.0
+    "as_of": "2026-12-30",
+    "prior_as_of": "2026-09-28",
+    "slope_now_pp": 0.41,
+    "slope_prior_pp": 0.38,
+    "change_bp": 3.0
   },
   "opportunity_cost": {
-    "gap_1m": 5.5,
-    "gap_3m": 6.3,
-    "ndx_1m": 1.8,
-    "gold_1m": -3.7,
-    "ndx_3m": -9.4,
-    "gold_3m": -15.7,
-    "gdxj_3m": -21.7,
-    "verdict": "Gap +6pp 3m / +6pp 1m - no extreme",
+    "gap_1m": 0.1,
+    "gap_3m": 4.0,
+    "ndx_1m": -0.9,
+    "gold_1m": -1.1,
+    "ndx_3m": -10.6,
+    "gold_3m": -14.6,
+    "gdxj_3m": -22.0,
+    "verdict": "Gap +4pp 3m / +0pp 1m - no extreme",
     "signal": "base"
   },
   "basis_monitor": {
@@ -94,12 +94,12 @@
     "scored": false
   },
   "swap": {
-    "pl_gbp": -1138,
+    "pl_gbp": -2772,
     "costs_gbp": 10.0,
     "stale": false
   },
   "portfolio": {
-    "current": 388055,
+    "current": 376323,
     "v2029_base": 0.77,
     "income_2029": 31570,
     "income_yield": 4.1,
@@ -112,64 +112,64 @@
     "africa": {
       "name": "Africa",
       "desc": "Gold producer + developer",
-      "value": 368198,
-      "pct": 94.9,
+      "value": 356321,
+      "pct": 94.7,
       "npv": "0.513 - 1.659",
       "jur": "8% disc",
       "jsig": "base",
       "lens": "0.8\u00d7 P/NAV 2030 \u00b7 10% haircut",
       "next": "New mine FID",
       "liq": "8.6d @ 20% ADV",
-      "beta": 1.55,
-      "beta_up": 1.44,
-      "beta_down": 1.66,
-      "beta_r2": 0.639,
+      "beta": 1.44,
+      "beta_up": 1.79,
+      "beta_down": 1.35,
+      "beta_r2": 0.521,
       "beta_adverse": false,
       "lsig": "base",
-      "adtv": 214782,
-      "ltrend": 0.75
+      "adtv": 207854,
+      "ltrend": 0.71
     },
     "asia": {
       "name": "Asia",
       "desc": "Gold developer (construction)",
-      "value": 19857,
-      "pct": 5.1,
+      "value": 20002,
+      "pct": 5.3,
       "npv": "0.154 - 0.465",
       "jur": "8% disc",
       "jsig": "base",
       "lens": "0.75\u00d7 P/NAV 2030 \u00b7 20% haircut",
       "next": "Flagship first gold",
       "liq": "0.2d @ 20% ADV",
-      "beta": 1.13,
-      "beta_up": 0.98,
-      "beta_down": 1.23,
-      "beta_r2": 0.42,
+      "beta": 1.11,
+      "beta_up": 1.79,
+      "beta_down": 1.35,
+      "beta_r2": 0.347,
       "beta_adverse": false,
       "lsig": "bull",
-      "adtv": 410886,
-      "ltrend": 0.57
+      "adtv": 413885,
+      "ltrend": 0.48
     }
   },
   "rotation": {
     "sessions": 5,
     "regime": "down",
-    "r_africa_pct": 3.33,
-    "r_asia_pct": -1.86,
-    "r_gold_gbp_pct": -2.98,
-    "beta_spread": 0.43,
-    "r_gold_usd_pct": -3.09,
+    "r_africa_pct": 0.0,
+    "r_asia_pct": 0.15,
+    "r_gold_gbp_pct": -2.42,
+    "beta_spread": 0.0,
+    "r_gold_usd_pct": -2.81,
     "regime_fx_driven": false,
-    "expected_spread_pct": -1.28,
-    "residual_pp": 6.48,
+    "expected_spread_pct": -0.0,
+    "residual_pp": -0.15,
     "threshold_pp": 5.0,
-    "signal": "bear",
+    "signal": "base",
     "low_confidence": false,
-    "verdict": "Africa ahead of beta by 6.5pp over 5 sessions (down-tape)",
-    "headline": "ENTRY WINDOW - AFRICA RICH",
-    "tone": "good",
-    "plain": "Africa +3.3%, Asia -1.9% over 5 sessions. Gold in GBP -3.0% implied Africa ahead by -1.3pp; it finished 6.5pp further ahead of that.",
-    "implication": "Africa is rich against Asia beyond the band. Favourable to sell into.",
-    "gap_to_trigger_pp": 0.0
+    "verdict": "Africa behind beta by 0.1pp over 5 sessions (down-tape)",
+    "headline": "IN LINE - HOLD",
+    "tone": "flat",
+    "plain": "Africa +0.0%, Asia +0.1% over 5 sessions. Gold in GBP -2.4% implied Africa ahead by -0.0pp; it finished 0.1pp behind that.",
+    "implication": "Within the +/-5.0pp band. Asia re-rating faster than beta explains - entry spread narrowing. 4.8pp from the trigger.",
+    "gap_to_trigger_pp": 4.8
   },
   "scenarios": {
     "2026": {
@@ -247,8 +247,8 @@
     "basis:calendar:KeyError"
   ],
   "_raw": {
-    "real_yield": 2.89,
-    "real_yield_date": "2026-12-29",
-    "dxy": 106.99199676513672
+    "real_yield": 2.9,
+    "real_yield_date": "2026-12-30",
+    "dxy": 107.4469985961914
   }
 }
